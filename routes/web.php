@@ -31,3 +31,8 @@ Route::get('/contoh2', [App\Http\Controllers\Contoh2Controller::class,'show']);
 Route::get('/coa', [App\Http\Controllers\CoaController::class,'index']);
 
 Route::resource('kamar', KamarController::class);
+
+// untuk contoh perusahaan
+use App\Http\Controllers\PerusahaanController;
+Route::resource('perusahaan', PerusahaanController::class);
+Route::get('/perusahaan/destroy/{id}', [PerusahaanController::class,'destroy']);
